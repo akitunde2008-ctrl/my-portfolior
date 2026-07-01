@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💻</text></svg>">
+    <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#3498db">
+</head>
+<body>
+
+    <nav class="navbar">
+       <div class="logo">🚀 W4S5I0U</div>
+    <img src="logo.jpeg" alt="Logo Portfolio" class="logo-img">
+</div>
+       <ul class="nav-links">
+    <li><a href="#propos">À propos</a></li>
+    <li><a href="#competences">Compétences</a></li>
+    <li><a href="#projets">Projets</a></li>
+    <li><a href="#parcours">Parcours</a></li> <li><a href="#contact">Contact</a></li>
+    <li><button id="theme-toggle" class="toggle-btn">🌙</button></li> 
+      </ul>
+    </nav>
+
+    <header id="propos" class="hero">
+        <div class="hero-content">
+            <h1>Salut, moi c'est <span class="highlight">W4S5I0U</span> 👋</h1>
+            <p>Développeur web en herbe. Passionné par la création de sites modernes et interactifs.</p>
+        </div>
+    </header>
+
+    <section id="competences" class="skills-section">
+    <h2>Mes Compétences</h2>
+    <div class="skills-container">
+        
+        <div class="skill-category">
+            <h3>🌐 Dev Web</h3>
+            <ul>
+                <li>HTML5 / CSS3</li>
+                <li>Intégration Responsive</li>
+                <li>Création de Portfolios</li>
+            </ul>
+        </div>
+
+        <div class="skill-category">
+            <h3>🔒 Cybersécurité</h3>
+            <ul>
+                <li>Sensibilisation au Phishing</li>
+                <li>Gestion des Mots de Passe</li>
+                <li>Bonnes pratiques de sécurité</li>
+            </ul>
+        </div>
+
+        <div class="skill-category">
+            <h3>🎨 Design</h3>
+            <ul>
+                <li>Cartes d'Invitation</li>
+                <li>Flyers & Affiches</li>
+                <li>Outils : Canva / Photoshop</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+    <section id="projets" class="projects-section">
+        <h2>Mes Projets</h2>
+       <div class="projects-grid">
+    
+    <a href="carte.html" style="text-decoration: none; color: inherit;">
+        <div class="project-card">
+            <h3>01. Carte & Sondage</h3>
+            <p>Une carte de visite interactive avec un formulaire de sondage intégré en HTML/CSS.</p>
+            <span class="tech-tag tag-web">HTML</span> <span class="tech-tag tag-web">CSS</span>
+        </div>
+    </a>
+
+    <div class="project-card security-card">
+        <h3>02. Password Generator 🔐</h3>
+        <p>Génère un mot de passe fort instantanément contre les attaques par force brute.</p>
+        
+        <input type="text" id="password-display" readonly placeholder="Clique sur Générer" style="width:100%; padding:10px; text-align:center; margin:10px 0; border-radius:5px; border:1px solid #ccc; font-family: monospace;">
+        <button type="button" onclick="generatePassword()" class="btn" style="background-color: #2e7d32; margin: 0; color: white; border: none; padding: 8px 15px; border-radius: 5px; cursor: pointer;">Générer 🚀</button>
+        
+        <br><br>
+        <span class="tech-tag tag-cyber">Cybersécurité</span> <span class="tech-tag tag-web">JS Actif</span>
+    </div>
+
+    <div class="project-card security-card">
+        <h3>03. Phishing Awareness Lab 🎣</h3>
+        <p>Création d'une fausse page de connexion pour montrer comment repérer les indices d'un email ou d'un site frauduleux.</p>
+        <span class="tech-tag tag-cyber">Sensibilisation</span> <span class="tech-tag tag-cyber">Blue Team</span>
+    </div>
+
+    <div class="project-card design-card">
+        <img src="https://images.unsplash.com/photo-1513151233558-d860c5398176?w=500" alt="Exemple d'invitation" style="width:100%; border-radius:8px; margin-bottom:15px; object-fit: cover; height: 140px;">
+        <h3>04. Graphisme : Cartes d'Invitation ✉️</h3>
+        <p>Conception visuelle et mise en page de cartes d'invitation personnalisées pour des événements.</p>
+        <span class="tech-tag tag-design">Design</span> <span class="tech-tag tag-tool">Canva</span>
+    </div>
+
+    <div class="project-card design-card">
+        <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?w=500" alt="Exemple de flyer" style="width:100%; border-radius:8px; margin-bottom:15px; object-fit: cover; height: 140px;">
+        <h3>05. Graphisme : Flyers & Affiches 📢</h3>
+        <p>Création de flyers percutants avec un travail sur la typographie et l'harmonie des couleurs.</p>
+        <span class="tech-tag tag-design">Print</span> <span class="tech-tag tag-tool">UI/UX</span>
+    </div>
+
+</div>
+
+        </div>
+    </section>
+
+   <footer id="contact" class="contact-section">
+    <h2>Me Contacter</h2>
+    <p>Un projet, une question ou une idée ? Laisse-moi un message !</p>
+    
+    <form action="https://api.web3forms.com/submit" method="POST" class="contact-form">
+        <input type="hidden" name="access_key" value="METS_TA_CLE_ICI">
+        
+        <input type="text" name="name" placeholder="Ton Nom" required>
+        <input type="email" name="email" placeholder="Ton Adresse Email" required>
+        <textarea name="message" rows="5" placeholder="Ton Message..." required></textarea>
+        
+        <button type="submit" class="contact-submit-btn">Envoyer le Message ✉️</button>
+    </form>
+
+    <div class="contact-links">
+        <a href="https://linkedin.com/in/ton-profil" target="_blank" class="linkedin-btn">Mon Profil LinkedIn 💼</a>
+    </div>
+</footer>
+
+<section id="parcours" class="timeline-section">
+    <h2>Mon Parcours</h2>
+    <div class="timeline">
+        
+        <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">2025</div>
+            <div class="timeline-content">
+                <h3>Découverte du Design Graphique</h3>
+                <p>Création de mes premières cartes d'invitation et flyers personnalisés. Apprentissage de l'harmonie des couleurs et des outils comme Canva.</p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">2026</div>
+            <div class="timeline-content">
+                <h3>Plongée dans le Code & la Cyber</h3>
+                <p>Apprentissage du HTML5 et du CSS3 pour créer mes propres sites web. Sensibilisation aux bases de la cybersécurité (phishing, force brute).</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<script>
+        // Gestion du Mode Sombre
+        const toggleBtn = document.getElementById('theme-toggle');
+        toggleBtn.addEventListener('click', () => {
+            document.body.classList.toggle('dark-mode');
+            if (document.body.classList.contains('dark-mode')) { 
+                toggleBtn.textContent = '☀️'; 
+            } else { 
+                toggleBtn.textContent = '🌙'; 
+            }
+        });
+
+        // Fonction du Générateur de Mots de Passe (Projet 02)
+        function generatePassword() {
+            const chars = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!@#$%^&*()";
+            let password = "";
+            for (let i = 0; i < 14; i++) {
+                password += chars.charAt(Math.floor(Math.random() * chars.length));
+            }
+            document.getElementById("password-display").value = password;
+        }
+
+if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('sw.js');
+}
+    </script>
+
+    
+</body>
+</html>
